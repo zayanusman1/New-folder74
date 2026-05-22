@@ -58,7 +58,7 @@
 
         function updateBalance() {
             document.getElementById('balance').textContent = balance.toFixed(2);
-        }
+        }           
         var account_Balance = 0;
         account_Balance =
         parseInt(current_balance_e1.innerText) +
@@ -67,5 +67,15 @@
         parseInt(account_balance);
          parseFloat(account_balance).toFixed(2);
     </script>
+    <div class="text-center mt-3 text-danger">
+        <script>
+            var entered_amount_e1 = document.getElementById("amount").value;
+            if (isNaN(entered_amount_e1) || entered_amount_e1 <= 0) {
+                document.write("Please enter a valid amount.");
+            }
+           
+        </script>
+    
+    </div>
 </body>
 </html>
